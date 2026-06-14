@@ -1,0 +1,15 @@
+------- THIS IS THE POST TEXT BUT WE DID NOT POSTED IT YET :(------------
+
+Successfully completed our UNIX/Linux Lab Final Project: Smart Linux Admin Dashboard.
+
+This project is a Bash-based terminal application that provides Linux administration tools through an interactive menu system. It includes system information, users and groups, file management, permission auditing, text/log analysis, backup creation, and report generation.
+
+Through this project, we applied practical Linux concepts such as shell scripting, file and directory management, permissions, redirection, pipes, text-processing tools, and automation.
+
+Team Members:
+- Mohammed Dhedy
+- Younes Hantoly
+
+#Linux #Unix #Bash #ShellScripting #ComputerScience #Programming
+
+

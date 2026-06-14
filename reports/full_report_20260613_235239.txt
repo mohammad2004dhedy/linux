@@ -1,0 +1,48 @@
+Smart Linux Admin Dashboard Report
+=================================
+Date: Sat Jun 13 11:52:39 PM EEST 2026
+Hostname: mohammed-Virtualbox
+Current User: mohammed
+
+System Information:
+Linux mohammed-Virtualbox 6.14.0-36-generic #36~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 15 15:45:17 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           390M  2.1M  388M   1% /run
+/dev/sda2        39G   19G   18G  51% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+efivarfs        256K  178K   74K  71% /sys/firmware/efi/efivars
+/dev/sda1       1.1G  6.2M  1.1G   1% /boot/efi
+tmpfs           390M  140K  390M   1% /run/user/1000
+/dev/sr0        6.0G  6.0G     0 100% /media/mohammed/Ubuntu 24.04.3 LTS amd641
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       2.2Gi       459Mi        50Mi       1.1Gi       1.6Gi
+Swap:          2.8Gi       461Mi       2.4Gi
+
+User and Group Information:
+uid=1000(mohammed) gid=1000(mohammed) groups=1000(mohammed),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),114(lpadmin)
+mohammed adm cdrom sudo dip plugdev users lpadmin
+
+Workspace Contents:
+total 12
+drwxrwxr-x 3 mohammed mohammed 4096 Jun 13 23:23 .
+drwxrwxr-x 9 mohammed mohammed 4096 Jun 13 23:36 ..
+-rw-rw-r-- 1 mohammed mohammed    0 Jun 13 23:12 dhedy
+drwxrwxr-x 2 mohammed mohammed 4096 Jun 13 23:23 docs
+-rw-rw-r-- 1 mohammed mohammed    0 Jun 13 23:22 test.txt
+
+Permission Audit:
+Executable files:
+World-writable files:
+
+Backup History:
+total 8.0K
+drwxrwxr-x 3 mohammed mohammed 4.0K Jun 13 23:30 backup_20260613_232924
+-rw-rw-r-- 1 mohammed mohammed  406 Jun 13 23:29 backup_20260613_232924.tar.gz
+
+Sample Log Error Count:
+3

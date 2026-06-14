@@ -1,0 +1,26 @@
+===== Text / Log File Analyzer =====
+
+File Name:
+sample.log
+
+Keyword:
+ERROR
+
+Search Results:
+2:ERROR Failed to open file
+5:ERROR Permission denied
+8:ERROR Network connection failed
+
+Line Count:
+8
+
+Unique Sorted Lines:
+ERROR Failed to open file
+ERROR Network connection failed
+ERROR Permission denied
+INFO Backup completed
+INFO User login successful
+INFO User logout
+WARNING Disk usage is high
+WARNING Memory usage is high
+EOF
